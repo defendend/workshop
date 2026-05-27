@@ -1,0 +1,6 @@
+---
+description: Grep-only rules for the unified Telegram workshop repo
+alwaysApply: true
+---
+
+Never call `ast-index` in this worktree. Use grep-style tools only.
