@@ -1,0 +1,1 @@
+Starting from the unified repository root, build a Markdown architecture map for Stories across Android and iOS. The map must include: major layers/modules, dependency edges, key production entrypoints, important runtime owners, and the shortest reading path on each platform. Do not assume module names in advance.

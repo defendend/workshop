@@ -1,0 +1,1 @@
+Starting from the unified repository root, trace how Stories is implemented on Android and iOS. Compare the entrypoints, main runtime owners, state flow, and the key production files on each platform. Return the shortest reading path for both sides. Do not assume module names in advance.
