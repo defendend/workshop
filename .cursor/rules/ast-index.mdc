@@ -1,0 +1,6 @@
+---
+description: AST-first rules for the unified Telegram workshop repo
+alwaysApply: true
+---
+
+Use `ast-index` first from `android/` and `ios/` separately. Do not use repo-root indexing for cross-platform tasks.
